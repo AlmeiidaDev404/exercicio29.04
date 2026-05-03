@@ -31,7 +31,7 @@ O programa solicita o salário do usuário e calcula quantos salários mínimos 
 
 ---
 
-## 🚀 Objetivo
+# 🚀 Objetivo
 
 Praticar lógica de programação e dar os primeiros passos com Python, focando em cálculos simples e interação com o usuário.
 
